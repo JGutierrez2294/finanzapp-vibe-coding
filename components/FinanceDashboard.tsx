@@ -135,9 +135,6 @@ export function FinanceDashboard({ appName, currency, defaultBudget }: Props) {
       {/* Header */}
       <header className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-6">
         <div>
-          <span className="inline-block rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-300">
-            Vibe Coding · Next.js 16 + TypeScript
-          </span>
           <h1 className="mt-2 text-3xl font-extrabold text-white">{appName}</h1>
           <p className="text-sm text-slate-400">
             Control de ingresos, gastos por categoría y presupuesto mensual en tiempo real.
